@@ -30,4 +30,4 @@ E aqui um exemplo de uso após estas declarações iniciais:
 `binding.textViewNomeDoServidor.setText("Fulano de tal")`
 `binding.editTextMatricula.text.toString()`
 
-Ou seja, através do binding é possível manupular view's de forma prática.
+Ou seja, através do binding é possível manupular view's de forma prática e com vantagens em relação ao findViewById conforme tópico disponível no site oficial [Android](https://developer.android.com/topic/libraries/view-binding?hl=pt-br#findviewbyid).
